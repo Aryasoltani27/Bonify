@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "bonify-attendance-deploy2.zip"
+      - "Bonify-latest.zip"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -32,7 +32,7 @@ jobs:
       - name: Extract uploaded project ZIP
         run: |
           mkdir -p source
-          unzip -q bonify-attendance-deploy2.zip -d source
+          unzip -q Bonify-latest.zip -d source
 
       - name: Run project tests
         working-directory: source
